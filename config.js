@@ -35,58 +35,47 @@ const CONFIG = {
   photos: [
     {
       src: "assets/images/selfie_berdua.jpg",
-      caption: "Selfie gemas kita berdua 🥰 Nggak pernah bosen pasang pose konyol bareng kamu yang selalu manis.",
       date: "Sweet Selfie"
     },
     {
       src: "assets/images/bromo.jpg",
-      caption: "Bidadariku waktu liburan di Bromo 🏔️✨ Pemandangannya megah, tapi tetep kamu yang paling menawan di mataku.",
       date: "Trip to Bromo"
     },
     {
       src: "assets/images/photobooth_snapbox.png",
-      caption: "Snapobox date kita yang seru banget! Dari gaya sok cool sampai pose teriak konyol bareng 🏠💕",
       date: "Snapobox Memories"
     },
     {
       src: "assets/images/cafe_pink.jpg",
-      caption: "Kulineran date sama si cantik serba pink 🌸 Senyum manis kamu selalu bikin suasana jadi seribu kali lebih hangat.",
-      date: "Cafe Date"
+      date: "Pinky Girl"
     },
     {
       src: "assets/images/mita_pink_sweater.jpg",
-      caption: "Salah satu foto tercantik favoritku! Anggun, manis, dan senyumannya selalu bikin hati langsung adem 🌷",
       date: "My Favorite Smile"
     },
     {
       src: "assets/images/photobooth_beautyplus.png",
-      caption: "Photobooth date BeautyPlus bareng kamu 📸 Selalu seru dan nggak pernah kehabisan gaya kalau sama kamu!",
       date: "BeautyPlus Photobooth"
     },
     {
       src: "assets/images/kebaya_rawr.jpg",
-      caption: "Pose 'rawr' gemas kamu waktu pakai kebaya biru 💙 Selalu cantik dan lucu apa adanya!",
-      date: "Kebaya Biru Cantik"
+      date: "Rawrrr"
     },
     {
       src: "assets/images/kebaya_full.jpg",
-      caption: "Penampilan anggun kamu berkebaya biru dan kain batik 🌷 Bener-bener memesona luar biasa.",
-      date: "Anggun & Menawan"
+      date: "Orang Imupp"
     },
     {
       src: "assets/images/melet_kacamata.jpg",
-      caption: "Pose melet gemas pakai kacamata 😜 Kelucuan alami kamu yang selalu sukses bikin kangen berat.",
-      date: "Candid Gemas"
+      date: "Candid Gemaccc"
     },
     {
       src: "assets/images/mukena_pink.webp",
-      caption: "Mode gemas di rumah pakai mukena pink kesayangan 🥊 Tetap lucu dan imut banget walaupun lagi random!",
-      date: "Home Sweet Home"
+      date: "Meh Pukul Meh"
     },
     {
       src: "assets/images/sleep_call.jpg",
-      caption: "Sleep call malam kita 💤 Pemandangan paling tenang dan damai waktu nemenin kamu tidur lelap.",
-      date: "Sleep Call Malam"
+      date: "Wayah Mlongo Rekk"
     }
   ],
 
