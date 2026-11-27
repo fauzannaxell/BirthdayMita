@@ -28,6 +28,14 @@
   <!-- Main Mobile App Wrapper -->
   <main class="mobile-wrapper z-10">
 
+    <!-- Decorative Inner Background Orbs & Particles -->
+    <div class="inner-bg-decor" aria-hidden="true">
+      <div class="bg-orb bg-orb-1"></div>
+      <div class="bg-orb bg-orb-2"></div>
+      <div class="bg-orb bg-orb-3"></div>
+      <div id="inner-particles-container" class="absolute inset-0 overflow-hidden"></div>
+    </div>
+
     <!-- Top App Bar / Header -->
     <header
       class="px-5 py-4 flex items-center justify-between border-b border-pink-100/60 z-20 bg-white/40 backdrop-blur-md">
@@ -58,7 +66,7 @@
     </header>
 
     <!-- CONTENT STAGES -->
-    <div class="flex-1 overflow-y-auto custom-scroll relative p-5 flex flex-col">
+    <div class="flex-1 overflow-y-auto custom-scroll relative p-5 flex flex-col z-10">
 
       <!-- ==============================================
            STAGE 1: THE SURPRISE GIFT BOX / OPENING
@@ -456,7 +464,7 @@
 
     <!-- Bottom Navigation / Progress Dots -->
     <footer
-      class="px-6 py-3 border-t border-pink-100/60 flex items-center justify-between text-xs text-neutral-400 bg-white/40 backdrop-blur-md">
+      class="px-6 py-3 border-t border-pink-100/60 flex items-center justify-between text-xs text-neutral-400 bg-white/40 backdrop-blur-md z-20">
       <div class="flex items-center space-x-1 font-medium">
         <span class="w-2 h-2 rounded-full bg-rose-500 animate-ping"></span>
         <span class="text-neutral-500 font-romantic text-base" id="footer-tag">Made with love</span>

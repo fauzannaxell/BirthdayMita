@@ -149,29 +149,33 @@ document.addEventListener('DOMContentLoaded', () => {
      2. FLOATING AMBIENT PARTICLES
   ============================================================== */
   function initFloatingParticles() {
-    const container = document.getElementById('particles-container');
-    if (!container) return;
-
+    const outerContainer = document.getElementById('particles-container');
+    const innerContainer = document.getElementById('inner-particles-container');
     const symbols = ['💖', '🌸', '✨', '💕', '🌷', '🤍', '⭐'];
-    const totalParticles = 18;
 
-    for (let i = 0; i < totalParticles; i++) {
-      const particle = document.createElement('div');
-      particle.className = 'floating-particle';
-      particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-      
-      const left = Math.random() * 100;
-      const size = 14 + Math.random() * 16;
-      const duration = 8 + Math.random() * 8;
-      const delay = Math.random() * 8;
+    const spawnParticles = (container, className, total, minDur, maxDur) => {
+      if (!container) return;
+      for (let i = 0; i < total; i++) {
+        const particle = document.createElement('div');
+        particle.className = className;
+        particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
-      particle.style.left = `${left}%`;
-      particle.style.fontSize = `${size}px`;
-      particle.style.animationDuration = `${duration}s`;
-      particle.style.animationDelay = `${delay}s`;
+        const left = Math.random() * 100;
+        const size = 12 + Math.random() * 14;
+        const duration = minDur + Math.random() * (maxDur - minDur);
+        const delay = Math.random() * 10;
 
-      container.appendChild(particle);
-    }
+        particle.style.left = `${left}%`;
+        particle.style.fontSize = `${size}px`;
+        particle.style.animationDuration = `${duration}s`;
+        particle.style.animationDelay = `${delay}s`;
+
+        container.appendChild(particle);
+      }
+    };
+
+    spawnParticles(outerContainer, 'floating-particle', 18, 8, 16);
+    spawnParticles(innerContainer, 'inner-floating-particle', 14, 10, 18);
   }
 
 
