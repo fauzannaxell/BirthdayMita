@@ -151,7 +151,35 @@ document.addEventListener('DOMContentLoaded', () => {
   function initFloatingParticles() {
     const outerContainer = document.getElementById('particles-container');
     const innerContainer = document.getElementById('inner-particles-container');
-    const symbols = ['💖', '🌸', '✨', '💕', '🌷', '🤍', '⭐'];
+    const symbols = ['💖', '🌸', '✨', '💕', '🌷', '🤍', '⭐', '🎀'];
+    const balloonColors = [
+      { body: '#f472b6', highlight: '#fbcfe8' },
+      { body: '#fb7185', highlight: '#fecdd3' },
+      { body: '#c084fc', highlight: '#e9d5ff' },
+      { body: '#fbbf24', highlight: '#fef08a' },
+      { body: '#f9a8d4', highlight: '#fdf2f8' }
+    ];
+
+    const createBalloonElement = (size, duration) => {
+      const color = balloonColors[Math.floor(Math.random() * balloonColors.length)];
+      const wrapper = document.createElement('div');
+      wrapper.className = 'floating-balloon';
+      wrapper.style.left = `${4 + Math.random() * 88}%`;
+      wrapper.style.width = `${size}px`;
+      wrapper.style.animationDuration = `${duration}s`;
+      // Negative delay agar balon langsung terlihat tersebar di layar saat halaman baru dibuka
+      wrapper.style.animationDelay = `${-(Math.random() * duration)}s`;
+
+      wrapper.innerHTML = `
+        <svg viewBox="0 0 40 68" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto drop-shadow-sm">
+          <ellipse cx="20" cy="21" rx="15" ry="18" fill="${color.body}" fill-opacity="0.58"/>
+          <ellipse cx="14.5" cy="14" rx="4" ry="6.5" transform="rotate(-22 14.5 14)" fill="${color.highlight}" fill-opacity="0.75"/>
+          <polygon points="20,39 17,43 23,43" fill="${color.body}" fill-opacity="0.65"/>
+          <path d="M20 43 Q 16 50, 21 56 T 19 67" stroke="${color.body}" stroke-opacity="0.45" stroke-width="1.3" fill="none"/>
+        </svg>
+      `;
+      return wrapper;
+    };
 
     const spawnParticles = (container, className, total, minDur, maxDur) => {
       if (!container) return;
@@ -160,10 +188,11 @@ document.addEventListener('DOMContentLoaded', () => {
         particle.className = className;
         particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
-        const left = Math.random() * 100;
-        const size = 12 + Math.random() * 14;
+        const left = Math.random() * 96;
+        const size = 13 + Math.random() * 14;
         const duration = minDur + Math.random() * (maxDur - minDur);
-        const delay = Math.random() * 10;
+        // Negative delay agar partikel langsung muncul merata sejak awal
+        const delay = -(Math.random() * duration);
 
         particle.style.left = `${left}%`;
         particle.style.fontSize = `${size}px`;
@@ -174,8 +203,21 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
 
-    spawnParticles(outerContainer, 'floating-particle', 18, 8, 16);
-    spawnParticles(innerContainer, 'inner-floating-particle', 14, 10, 18);
+    // Partikel & balon untuk background luar (Desktop)
+    spawnParticles(outerContainer, 'floating-particle', 22, 10, 18);
+    if (outerContainer) {
+      for (let b = 0; b < 7; b++) {
+        outerContainer.appendChild(createBalloonElement(34 + Math.random() * 16, 16 + Math.random() * 8));
+      }
+    }
+
+    // Partikel & balon pastel untuk background dalam (Tampilan HP)
+    spawnParticles(innerContainer, 'inner-floating-particle', 16, 11, 19);
+    if (innerContainer) {
+      for (let b = 0; b < 5; b++) {
+        innerContainer.appendChild(createBalloonElement(26 + Math.random() * 10, 17 + Math.random() * 7));
+      }
+    }
   }
 
 
