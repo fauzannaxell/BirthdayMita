@@ -12,7 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentStage = 1;
   let currentPhotoIndex = 0;
   let openedReasonsCount = 0;
-  let hugCount = 0;
   let isPlayingMusic = false;
   let audioContext = null;
   let synthInterval = null;
@@ -42,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Initialize Stage 5 (Surat Cinta)
   initStage5();
 
-  // Initialize Stage 6 (Mini Game & Hugs)
+  // Initialize Stage 6 (Mini Game & WhatsApp Reply)
   initStage6();
 
   // Global Click Floating Heart Effect
@@ -377,7 +376,7 @@ document.addEventListener('DOMContentLoaded', () => {
         osc.start(audioContext.currentTime + i * 0.08);
         osc.stop(audioContext.currentTime + i * 0.08 + 0.6);
       });
-    } catch (e) {}
+    } catch (e) { }
   }
 
 
@@ -774,13 +773,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   /* ==============================================================
-     STAGE 6: MINI GAME & VIRTUAL HUG
+     STAGE 6: MINI GAME & WHATSAPP REPLY
   ============================================================== */
   function initStage6() {
     const btnYes = document.getElementById('btn-yes');
     const btnNo = document.getElementById('btn-no');
-    const btnHug = document.getElementById('btn-send-hug');
-    const hugCountDisplay = document.getElementById('hug-count');
     const btnRestart = document.getElementById('btn-restart');
     const gameContainer = document.getElementById('game-btn-container');
 
@@ -811,43 +808,22 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // "SAYANG BANGET" Click
+    // "Iya, sayang" Click
     if (btnYes) {
       btnYes.addEventListener('click', () => {
-        triggerPartyConfetti();
-        playChimeSound();
+        triggerConfettiBurst();
 
         Swal.fire({
-          title: 'AKU JUGA SAYANG BANGET! 💖',
-          text: `Nggak ada yang lebih berharga selain kamu di hidup aku, ${CONFIG.girlfriendName || 'Mita'}. Love you to the moon and back! ✨`,
+          title: 'Timaaciii yaaaawwww.',
+          text: `Aku juga sayanggg sama kamu, ${CONFIG.girlfriendName || 'Mita'}.`,
           icon: 'success',
-          confirmButtonText: 'Peluk Erat 🤗',
-          confirmButtonColor: '#ec4899',
+          confirmButtonText: 'Tutup',
+          confirmButtonColor: '#f43f5e',
           customClass: {
             popup: 'rounded-3xl',
-            confirmButton: 'rounded-2xl px-6 py-2.5 font-bold shadow-lg'
+            confirmButton: 'rounded-2xl px-6 py-2.5 font-semibold shadow-md'
           }
         });
-      });
-    }
-
-    // Virtual Hug Counter
-    if (btnHug) {
-      btnHug.addEventListener('click', (e) => {
-        hugCount++;
-        if (hugCountDisplay) hugCountDisplay.textContent = hugCount;
-
-        // Vibrate gently
-        if (navigator.vibrate) navigator.vibrate(50);
-
-        // Burst little hearts
-        createHeartAt(e.clientX, e.clientY);
-        playChimeSound();
-
-        // Milestone alerts
-        if (hugCount === 10) {
-          triggerConfettiBurst();
-        }
       });
     }
 
@@ -919,8 +895,10 @@ document.addEventListener('DOMContentLoaded', () => {
   ============================================================== */
   function initGlobalClickHearts() {
     document.addEventListener('click', (e) => {
+      // Halaman terakhir dibuat lebih tenang tanpa efek hati di setiap klik
+      if (currentStage === 6) return;
       // Don't spawn if clicked on specific buttons that already have effects
-      if (e.target.closest('#btn-send-hug') || e.target.closest('#cake-wrapper')) return;
+      if (e.target.closest('#cake-wrapper')) return;
       createHeartAt(e.clientX, e.clientY);
     });
   }

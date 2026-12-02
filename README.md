@@ -27,11 +27,10 @@ Website ucapan ulang tahun interaktif, romantis, dan responsif (dioptimalkan khu
    - Surat di atas kertas perkamen vintage berstempel lilin romantis.
    - Berisi doa, ungkapan terima kasih, dan harapan tulus.
 
-6. **Mini Game Lucu & Pelukan Virtual 🥰**
+6. **Mini Game Lucu 🥰**
    - Pertanyaan: *"Sayang nggak sama Mas Fauzan?"*
-   - Tombol **"SAYANG BANGET!"** memicu efek perayaan dan popup manis.
+   - Tombol **"Iya, sayang"** memicu konfeti dan popup manis.
    - Tombol **"Nggak"** adalah tombol jahil yang akan **kabur/loncat otomatis** setiap kali disentuh!
-   - **Counter Peluk Virtual**: Pacar bisa mengetuk tombol untuk mengirim pelukan hangat virtual dengan hujan love.
 
 7. **Pemutar Musik Romantis (Music Player) ♫**
    - Desain piringan hitam (vinyl) berputar di pojok kanan atas.
