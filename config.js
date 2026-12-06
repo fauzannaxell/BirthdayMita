@@ -25,36 +25,36 @@ const CONFIG = {
   // website memiliki built-in synthesizer nada romantis otomatis (Web Audio API)
   // Jika kamu punya file lagu MP3 sendiri, masukkan ke folder "assets/audio/lagu.mp3"
   music: {
-    title: "Romantic Melody ♫",
+    title: "Happy Birthday ♫",
     artist: "A Special Song For You",
-    customAudioPath: "assets/audio/lagu.mp3" // Ganti bila ada file lagu mp3 lokal
+    customAudioPath: "assets/audio/ultahh.mp3" // Ganti bila ada file lagu mp3 lokal
   },
 
   // Foto-foto Kenangan (Polaroid Gallery)
   // Keterangan disesuaikan dengan momen dan aktivitas di dalam setiap foto asli!
   photos: [
     {
-      src: "assets/images/selfie_berdua.jpg",
+      src: "assets/images/selfie_berdua.avif",
       date: "Sweet Selfie"
     },
     {
-      src: "assets/images/bromo.jpg",
+      src: "assets/images/bromo.avif",
       date: "Trip to Bromo"
     },
     {
-      src: "assets/images/photobooth_snapbox.png",
+      src: "assets/images/photobooth_snapbox.avif",
       date: "Snapobox Memories"
     },
     {
-      src: "assets/images/cafe_pink.jpg",
+      src: "assets/images/cafe_pink.avif",
       date: "Pinky Girl"
     },
     {
-      src: "assets/images/mita_pink_sweater.jpg",
+      src: "assets/images/mita_pink_sweater.avif",
       date: "My Favorite Smile"
     },
     {
-      src: "assets/images/photobooth_beautyplus.png",
+      src: "assets/images/photobooth_beautyplus.avif",
       date: "BeautyPlus Photobooth"
     },
     {
@@ -62,11 +62,11 @@ const CONFIG = {
       date: "Rawrrr"
     },
     {
-      src: "assets/images/kebaya_full.jpg",
+      src: "assets/images/kebaya_full.avif",
       date: "Orang Imupp"
     },
     {
-      src: "assets/images/melet_kacamata.jpg",
+      src: "assets/images/melet_kacamata.avif",
       date: "Candid Gemaccc"
     },
     {
@@ -74,7 +74,7 @@ const CONFIG = {
       date: "Meh Pukul Meh"
     },
     {
-      src: "assets/images/sleep_call.jpg",
+      src: "assets/images/sleep_call.avif",
       date: "Wayah Mlongo Rekk"
     }
   ],
