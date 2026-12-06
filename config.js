@@ -58,7 +58,7 @@ const CONFIG = {
       date: "BeautyPlus Photobooth"
     },
     {
-      src: "assets/images/kebaya_rawr.jpg",
+      src: "assets/images/kebaya_rawr.avif",
       date: "Rawrrr"
     },
     {
@@ -84,22 +84,22 @@ const CONFIG = {
     {
       icon: "heart",
       title: "Orang Imup",
-      desc: "Nggak ada yang lebih menenangkan selain ngelihat kamu senyum tulus dan bahagia."
+      desc: "Ngga ada yang lebih menenangkan selain ngelihat kamu senyum tulus dan bahagia."
     },
     {
       icon: "sparkles",
       title: "Perhatian Kecilmu",
-      desc: "Caramu memperhatikan hal-hal kecil bikin aku selalu ngerasa dihargai dan disayang."
+      desc: "Caramu memperhatikan hal-hal kesyil bikin aku selalu ngerasa dihargai dan disayang."
     },
     {
       icon: "home",
       title: "Tempat Paling Nyaman",
-      desc: "Di tengah padat dan capeknya dunia luar, ngobrol sama kamu selalu jadi tempat pulang ternyaman."
+      desc: "Di tengah padat dan capenya dunia luar, ngobrol sama kamu selalu jadi tempat pulang ternyaman."
     },
     {
       icon: "sun",
       title: "Tawa yang Menular",
-      desc: "Suara tawamu dan yapping random kamu yang selalu bisa bikin hariku berwarna."
+      desc: "Suara tawamu dan yapping randommu yang selalu bisa bikin hariku berwarna."
     },
     {
       icon: "shield",
@@ -109,7 +109,7 @@ const CONFIG = {
     {
       icon: "crown",
       title: "Apa Adanya Kamu",
-      desc: "Kamu nggak perlu jadi orang lain. Kamu yang sekarang adalah orang terbaik yang pernah ada di hidupku."
+      desc: "Kamu ngga perlu jadi orang lain. Kamu yang sekarang adalah orang terbaik yang pernah ada di hidupku."
     }
   ],
 
@@ -117,10 +117,10 @@ const CONFIG = {
   letter: {
     greeting: "Haii Sayangkuuu,",
     paragraphs: [
-      "Selamat ulang tahun yaa perempuan favoritku! Di hari yang sangat spesial ini, aku cuma mengucapkan terima kasih yang sebesar-besarnya karena kamu sudah hadir di hidupku.",
-      "Melihat caramu tersenyum, mendengar ceritamu setiap hari, dan berjalan berdampingan sama kamu adalah salah satu anugerah terindah yang selalu aku syukuri.",
+      "Selamat ulang tahun sayangku cintaku cantikku manisku! Di hari yang sangat spesial ini, aku cuma mengucapkan terima kasih yang sebesar-besarnya karena kamu sudah hadir di hidupku.",
+      "Melihat caramu tersenyum, mendengar ceritamu setiap hari, dan berjalan berdampingan sama kamu adalah salah satu hal yang selalu aku syukuri.",
       "Semoga di usiamu yang baru ini, kamu selalu diberikan kesehatan, kelancaran dalam segala urusan dan cita-citamu, serta dikelilingi orang baik dan juga kebahagiaan yang nggak ada habisnya.",
-      "Jangan pernah merasa sendirian yaa, karena ada aku yang akan selalu siap mendengarkan, mendukung, dan ada di samping kamu.",
+      "Jangan pernah merasa sendirian yaaa, karena ada aku yang akan selalu siap mendengarkan, mendukung, dan ada di samping kamu.",
       "Sekali lagi, Happy Birthday Sayangg! I love you so much, today, tomorrow, and always. ❤️"
     ],
     closing: "Dengan segenap rasa sayang,",

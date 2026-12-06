@@ -815,7 +815,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         Swal.fire({
           title: 'Timaaciii yaaaawwww.',
-          text: `Aku juga sayanggg sama kamu, ${CONFIG.girlfriendName || 'Mita'}.`,
+          text: `Aku juga sayanggg sama kamu, ${CONFIG.girlfriendName || 'adekk'}.`,
           icon: 'success',
           confirmButtonText: 'Tutup',
           confirmButtonColor: '#f43f5e',
